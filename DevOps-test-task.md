@@ -17,9 +17,9 @@
 Deliverables:
 * script for Jenkins+apache+releases folder setup
 * git repository with:
-  * * java helloworld app
-  * * ant script
-  * * jenkins configuration
+  * java helloworld app
+  * ant script
+  * jenkins configuration
 
 Task is expected to be done in 5 days
 
